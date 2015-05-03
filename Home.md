@@ -30,13 +30,15 @@ This game is designed for both iPhone and iPad.
 
 #Assets
 ### Hero of the game, Wolfe, fights and unlocks cool attack combos
+
 ### Enemy aliens
 * Dead Bunny
 * Gaso
 * Hencher
 * Fester
 * Fister
-### Power-ups:
+
+### Power-ups
 * Health – Get bonus health points 
 * 2X – Deal twice the damage
 * Star – Get bonus points to add to game score
