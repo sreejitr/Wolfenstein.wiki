@@ -14,7 +14,7 @@ This game is designed for both iPhone and iPad.
 #Fight Strategy
 * Wolfe fights enemy aliens, grabs power-ups and uses special combos 
 * Enemy players recognize Wolfe’s movements and randomly change their positions accordingly, to either attack or get away from an attack 
-* Enemy players use special attack combos and compete for power-ups at levels with increased difficulty
+* Enemy players are tougher, faster and compete for power-ups at levels with increased difficulty
 
 #Notable features
 ****Multiple gesture recognizer:
