@@ -17,26 +17,26 @@ This game is designed for both iPhone and iPad.
 * Enemy players are tougher, faster and compete for power-ups at levels with increased difficulty
 
 #Notable features
-****Multiple gesture recognizer:
+### Multiple gesture recognizer:
 * Single touch for normal attack
 * Swipe left/Swipe right to move left and right
 * Swipe up or diagonally to jump up/jump left or right
 * Swipe down for special attack combos 
 
-****Two modes of playing
+### Two modes of playing
 * Training mode with Dead Bunny to help users familiarize themselves with the controls
 * Challenge mode to fight real Enemy players  
 * Training level is added as the first level to the game
 
 #Assets
-****Hero of the game, Wolfe, fights and unlocks cool attack combos
-****Enemy aliens
+### Hero of the game, Wolfe, fights and unlocks cool attack combos
+### Enemy aliens
 * Dead Bunny
 * Gaso
 * Hencher
 * Fester
 * Fister
-****Power-ups:
+### Power-ups:
 * Health – Get bonus health points 
 * 2X – Deal twice the damage
 * Star – Get bonus points to add to game score
