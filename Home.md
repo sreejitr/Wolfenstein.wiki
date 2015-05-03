@@ -7,7 +7,7 @@ Help Wolfe defeat the alien overlords. Engage in one-on-one combat with several 
 * Train and Fight with aliens 
 * Win one on one fights and unlock levels with newer and more challenging enemies
 * Collect power-ups to help defeat your opponents
-* Earn high scores in each fight to unlock more attack combos 
+* Unlock higher levels to use special attack combos 
 
 This game is designed for both iPhone and iPad.
 
