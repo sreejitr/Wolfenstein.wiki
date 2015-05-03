@@ -1,6 +1,6 @@
 Welcome to the Wolfenstein wiki!
 
-### Progress Report 
+# Progress Report 
 
 
 #Date: March 24th 2015
@@ -213,7 +213,7 @@ Added ability to replay levels that have been unlocked
 
 Enabled game to pause when it goes to the background
 
-<b>What I did/am doing this week..
+<b>What I did this week..
 
 Added jump left and jump right movements to Fester and Fister
 
