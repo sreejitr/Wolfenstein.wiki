@@ -26,7 +26,7 @@ This game is designed for both iPhone and iPad.
 ### Two modes of playing
 * Training mode with Dead Bunny to help users familiarize themselves with the controls
 * Challenge mode to fight real Enemy players  
-* Training level is added as the first level to the game
+* Training level is the first level of the game
 
 #Assets
 ### Hero of the game, Wolfe, fights and unlocks cool attack combos
