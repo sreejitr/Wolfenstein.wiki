@@ -7,7 +7,7 @@ Help Wolfe defeat the alien overlords. Engage in one-on-one combat with several 
 * Train and Fight with aliens 
 * Win one on one fights and unlock levels with newer and more challenging enemies
 * Collect power-ups to help defeat your opponents
-* Unlock higher levels to use special attack combos 
+* Unlock higher levels to use special attack combo 
 
 This game is designed for both iPhone and iPad.
 
@@ -21,7 +21,7 @@ This game is designed for both iPhone and iPad.
 * Single touch for normal attack
 * Swipe left/Swipe right to move left and right
 * Swipe up or diagonally to jump up/jump left or right
-* Swipe down for special attack combos 
+* Swipe down for special attack combo
 
 ### Two modes of playing
 * Training mode with Dead Bunny to help users familiarize themselves with the controls
@@ -29,7 +29,7 @@ This game is designed for both iPhone and iPad.
 * Training level is the first level of the game
 
 #Assets
-### Hero of the game, Wolfe, fights and unlocks cool attack combos
+### Hero of the game, Wolfe, fights and unlocks new levels till he has defeated the alien leader
 
 ### Enemy aliens
 * Dead Bunny
