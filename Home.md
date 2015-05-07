@@ -12,7 +12,7 @@ Help Wolfe defeat the alien overlords. Engage in one-on-one combat with several 
 This game is designed for both iPhone and iPad.
 
 #Fight Strategy
-* Wolfe fights enemy aliens, grabs power-ups and uses special combos 
+* Wolfe fights enemy aliens, grabs power-ups and uses special combo 
 * Enemy players recognize Wolfe’s movements and randomly change their positions accordingly, to either attack or get away from an attack 
 * Enemy players are tougher, faster and compete for power-ups at levels with increased difficulty
 
@@ -40,7 +40,7 @@ This game is designed for both iPhone and iPad.
 
 Reduce enemy's health to zero to win a fight and unlock next level. 
 
-### Power-ups
+### Power-ups - Particle effects created using Spritebuilder
 * Health – Get bonus health points 
 * 2X – Deal twice the damage
 * Star – Get bonus points to add to game score
