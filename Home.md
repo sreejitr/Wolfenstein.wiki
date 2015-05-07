@@ -37,6 +37,7 @@ This game is designed for both iPhone and iPad.
 * Hencher
 * Fester
 * Fister
+
 Reduce enemy's health to zero to win a fight and unlock next level. 
 
 ### Power-ups
@@ -46,5 +47,6 @@ Reduce enemy's health to zero to win a fight and unlock next level.
 * Shield – Fight with no damage to your health
 * Freeze – Freeze your enemy for 10 seconds, tip the odds in your favor
 * Lightening – Stun your enemy, deal more than twice the damage
+
 Jump up and grab power-ups to help you along the way 
  
